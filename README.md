@@ -3,7 +3,7 @@
 *Graded Challenge ini dibuat guna mengevaluasi pembelajaran pada Hacktiv8 Data Science Fulltime Program khususnya pada konsep Clustering*
 
 ---
-
+ 
 ## Assignment Objectives
 
 *Graded Challenge 6* ini dibuat dengan tujuan sebagai berikut:
